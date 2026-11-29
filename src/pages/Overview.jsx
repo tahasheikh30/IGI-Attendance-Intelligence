@@ -86,7 +86,7 @@ export default function Overview() {
       <div className="stat-row">
         <StatCard label="Employees" value={kpis.totalEmployees} unit="headcount" />
         <StatCard label="Avg late rate" value={`${kpis.avgLatePct}%`} unit="% of days" tone={kpis.avgLatePct > 40 ? "warn" : undefined} />
-        <StatCard label="Chronic latecomers" value={kpis.chronicLate} unit="employees" sub="late 60%+ of days" tone="danger" />
+        <StatCard label="Chronic latecomers" value={kpis.chronicLate} sub="late 60%+ of days" tone="danger" />
         <StatCard label="Avg late hours" value={`${kpis.avgOtHours}h`} unit="hours" sub="per employee" />
         <StatCard label="Missing punches" value={kpis.totalMissing} unit="days" tone="warn" />
         <StatCard label="Early departures" value={kpis.totalEarly} unit="days" tone={kpis.totalEarly > 0 ? "warn" : undefined} />
