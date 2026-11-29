@@ -1282,7 +1282,9 @@ h1 {
 :root[data-theme="dark"] .chip-active:hover { background: #2C77B3; border-color: #2C77B3; }
 :root[data-theme="dark"] .btn-danger-solid,
 :root[data-theme="dark"] .btn-danger-solid:hover { background: #B8402A; }
-:root[data-theme="dark"] .navbar-brand-logo { background: #fff; border-radius: 6px; padding: 2px 4px; }
+/* the logo's black text and arc disappear on a dark background, so swap in a version with light text */
+:root[data-theme="dark"] .navbar-brand-logo,
+:root[data-theme="dark"] .app-footer-logo { content: url("/assets/igi-logo-dark.png"); }
 :root[data-theme="dark"] .drawer-overlay,
 :root[data-theme="dark"] .settings-overlay { background: rgba(0, 0, 0, 0.6); }
 :root[data-theme="dark"] .card,
